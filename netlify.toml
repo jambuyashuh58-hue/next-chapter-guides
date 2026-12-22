@@ -17,16 +17,8 @@
   status = 301
 [[redirects]]
   from = "/blog/*"
-  to = "https://next-chapter-blog.netlify.app/"
+  to = "https://next-chapter-blog.netlify.app/:splat"
   status = 301
-[[redirects]]
-  from = "/crew"
-  to = "https://sidequestcrew.space/"
-  status = 302
-[[redirects]]
-  from = "/crew/*"
-  to = "https://sidequestcrew.space/"
-  status = 302
 [[redirects]]
   from = "/side-quest-crew/*"
   to = "https://sidequestcrew.space/"
