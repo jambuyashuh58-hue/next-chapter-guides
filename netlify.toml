@@ -13,11 +13,11 @@
 
 [[redirects]]
   from = "/blog"
-  to = "https://nextchaptergide.site/"
+  to = "https://next-chapter-blog.netlify.app/"
   status = 301
 [[redirects]]
   from = "/blog/*"
-  to = "https://nextchaptergide.site/"
+  to = "https://next-chapter-blog.netlify.app/"
   status = 301
 [[redirects]]
   from = "/crew"
