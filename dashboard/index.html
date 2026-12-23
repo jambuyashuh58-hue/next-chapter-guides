@@ -226,7 +226,7 @@ function render(d){
     if(a.ctaVisitors>0&&ctr>=0.05)flags.push(["c-grn","Converts"]);
     return {...a,flags}});
   $("#articles").innerHTML=table([
-    {h:"Article",f:r=>`<a href="https://nextchaptergide.site/?name=${encodeURIComponent(r.slug)}" target="_blank" rel="noopener" style="color:var(--blue)">${esc(title(r.slug))}</a>`},
+    {h:"Article",f:r=>`<a href="https://next-chapter-blog.netlify.app/?name=${encodeURIComponent(r.slug)}" target="_blank" rel="noopener" style="color:var(--blue)">${esc(title(r.slug))}</a>`},
     {h:"Visitors",n:1,f:r=>nf(r.visitors)},{h:"Read half",n:1,f:r=>pct(r.read50,r.visitors)},{h:"Read end",n:1,f:r=>pct(r.read90,r.visitors)},
     {h:"Store clicks",n:1,f:r=>nf(r.ctaVisitors)+" · "+pct(r.ctaVisitors,r.visitors)},{h:"Buy clicks",n:1,f:r=>nf(r.buyVisitors)},{h:"Orders",n:1,f:r=>nf(r.orders)},
     {h:"Flags",f:r=>r.flags.map(f=>`<span class="chip ${f[0]}">${f[1]}</span>`).join("")}

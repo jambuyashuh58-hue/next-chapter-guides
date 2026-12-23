@@ -49,12 +49,12 @@
   "redirects": [
     {
       "source": "/blog",
-      "destination": "https://nextchaptergide.site/",
+      "destination": "https://next-chapter-blog.netlify.app/",
       "permanent": true
     },
     {
       "source": "/blog/:path*",
-      "destination": "https://nextchaptergide.site/",
+      "destination": "https://next-chapter-blog.netlify.app/",
       "permanent": true
     },
     {
